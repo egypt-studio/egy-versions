@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-18",
+  "resources": {
+    "egy_announce": {
+      "version": "3.0.0",
+      "notes": [
+        "First release on egy_lib (rebuilt from the old version: server-side checks, new UI kit, Arabic + English).",
+        "v2 compatibility: the konar_notify:client:Notify event keeps working; provide 'konar-notify'. MIGRATION.md."
+      ]
+    },
+    "egy_barber": {
+      "version": "3.0.0",
+      "notes": [
+        "Rebuilt on egy_lib: live preview with a chair camera, styles and colours from the game, one atomic payment, Arabic + English.",
+        "MIGRATION.md: upgrade guide from the v2 script."
+      ]
+    },
+    "egy_carremote": {
+      "version": "3.0.0",
+      "notes": [
+        "First release on egy_lib (rebuilt from the old version: server-side checks, new UI kit, Arabic + English).",
+        "MIGRATION.md: upgrade guide from the v2 script."
+      ]
+    },
+    "egy_cloakroom": {
+      "version": "3.0.0",
+      "notes": [
+        "Standalone cloak room on egy_lib (replaces the esx_policejob fork): any job, grade-locked outfits, armour, tracked equipment, Arabic + English.",
+        "MIGRATION.md: upgrade guide from the v2 script."
+      ]
+    },
+    "egy_emotes": {
+      "version": "3.0.0",
+      "notes": [
+        "Rebuilt on egy_lib: emote data file, search, favourites, quick wheel, shared emotes, walks, moods, crouch; all 55 old animations kept.",
+        "v2 compatibility: exports['konar-animationmenu']:IsCrouched keeps working; provide 'konar-animationmenu'. MIGRATION.md."
+      ]
+    },
+    "egy_lib": {
+      "version": "0.2.0",
+      "notes": [
+        "Egy.Context (menus with sub menus, icons, badges, disabled rows; keyboard + mouse) and Egy.Input (text, number, textarea, select, checkbox, password) with the s",
+        "Confirm / Context / Input share one modal: one at a time, closed when the calling script stops.",
+        "Local fonts in the UI Kit (IBM Plex Sans Arabic, JetBrains Mono; SIL OFL): no CDN, same look offline."
+      ]
+    },
+    "egy_npc": {
+      "version": "3.0.0",
+      "notes": [
+        "Rebuilt on egy_lib (replaces EgyptStudioUi): dialogue box with choices, server-checked actions (heal, duty, shop, events), custom actions via export, Arabic + E",
+        "MIGRATION.md: upgrade guide from the v2 script."
+      ]
+    },
+    "egy_os": {
+      "version": "3.0.0",
+      "notes": [
+        "New OS for PC + laptop on egy_lib (replaces konar_pc, konar_laptop, esx_sit): window manager, taskbar, notes, calculator, whitelisted browser, settings, App SDK",
+        "MIGRATION.md: upgrade guide from the v2 script."
+      ]
+    },
+    "egy_phone": {
+      "version": "3.1.0",
+      "notes": [
+        "Moved into egy-scripts as egy_phone: framework, inventory, money, society and notify now go through egy_lib (ESX / QBCore / Qbox, ox / qs / qb / core inventorie",
+        "Company withdraw (Business app) pays only after the company account removal succeeds.",
+        "UI: Egypt Studio UI Kit font + tokens; the server's egy:accent is the default accent until the player picks a theme."
+      ]
+    },
+    "egy_pilotjob": {
+      "version": "3.0.0",
+      "notes": [
+        "Rebuilt on egy_lib (replaces konar_flightjob + konar_enterservice): mission board, ranks + XP, server-spawned aircraft, server-checked stops, flight HUD, Arabic",
+        "MIGRATION.md: upgrade guide from the v2 script."
+      ]
+    },
+    "egy_platescan": {
+      "version": "3.0.0",
+      "notes": [
+        "First release on egy_lib (rebuilt from the old version: server-side checks, new UI kit, Arabic + English).",
+        "Upgrade from v2: flags in the old plates table are imported once (Config.ImportOldFlagsAs). MIGRATION.md."
+      ]
+    },
+    "egy_radio": {
+      "version": "3.0.0",
+      "notes": [
+        "First release on egy_lib (rebuilt from the old version: server-side checks, new UI kit, Arabic + English).",
+        "v2 compatibility: exports['konar_radio']:Give/RemoveRadioChannelAccess (server) keep working; provide 'konar_radio'. MIGRATION.md."
+      ]
+    }
+  }
+}
