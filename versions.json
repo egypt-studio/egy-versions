@@ -1,90 +1,99 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-25",
   "resources": {
     "egy_announce": {
       "version": "3.0.0",
       "notes": [
-        "First release on egy_lib (rebuilt from the old version: server-side checks, new UI kit, Arabic + English).",
-        "v2 compatibility: the konar_notify:client:Notify event keeps working; provide 'konar-notify'. MIGRATION.md."
+        "Rebuilt on egy_lib for ESX, QBCore and Qbox. English and Arabic.",
+        "Permissions and payment are checked on the server.",
+        "New TV news banner, with its own design for each department."
       ]
     },
     "egy_barber": {
-      "version": "3.0.0",
+      "version": "3.1.0",
       "notes": [
-        "Rebuilt on egy_lib: live preview with a chair camera, styles and colours from the game, one atomic payment, Arabic + English.",
-        "MIGRATION.md: upgrade guide from the v2 script."
+        "Works on ox_core, ND_Core and vRP 2 as well as ESX, QBCore and Qbox (needs egy_lib 0.3.1).",
+        "Players sit in the real chair with a barber behind them. All seven shops are set up. Turn the barber off with Config.Barber.",
+        "The camera moves smoothly. Drag to look around and scroll to zoom."
       ]
     },
     "egy_carremote": {
-      "version": "3.0.0",
+      "version": "3.1.0",
       "notes": [
-        "First release on egy_lib (rebuilt from the old version: server-side checks, new UI kit, Arabic + English).",
-        "MIGRATION.md: upgrade guide from the v2 script."
+        "Works on ox_core, ND_Core and vRP 2.",
+        "Players with keys from qb-vehiclekeys or ND_Core can use the remote too, not only the owner.",
+        "New: U locks or unlocks the nearest car without opening the remote (Config.QuickLock)."
       ]
     },
     "egy_cloakroom": {
       "version": "3.0.0",
       "notes": [
-        "Standalone cloak room on egy_lib (replaces the esx_policejob fork): any job, grade-locked outfits, armour, tracked equipment, Arabic + English.",
-        "MIGRATION.md: upgrade guide from the v2 script."
+        "Now a separate script on egy_lib, for any job on ESX, QBCore and Qbox. English and Arabic.",
+        "Outfits and equipment by grade, checked on the server.",
+        "Weapons are tracked in the database until they are returned."
       ]
     },
     "egy_emotes": {
       "version": "3.0.0",
       "notes": [
-        "Rebuilt on egy_lib: emote data file, search, favourites, quick wheel, shared emotes, walks, moods, crouch; all 55 old animations kept.",
-        "v2 compatibility: exports['konar-animationmenu']:IsCrouched keeps working; provide 'konar-animationmenu'. MIGRATION.md."
+        "Rebuilt on egy_lib for ESX, QBCore and Qbox. English and Arabic.",
+        "New menu with search, categories and favourites.",
+        "Hover an emote to see it on a copy of your character (Config.Preview)."
       ]
     },
     "egy_lib": {
-      "version": "0.2.0",
+      "version": "0.3.2",
       "notes": [
-        "Egy.Context (menus with sub menus, icons, badges, disabled rows; keyboard + mouse) and Egy.Input (text, number, textarea, select, checkbox, password) with the s",
-        "Confirm / Context / Input share one modal: one at a time, closed when the calling script stops.",
-        "Local fonts in the UI Kit (IBM Plex Sans Arabic, JetBrains Mono; SIL OFL): no CDN, same look offline."
+        "Egy.HasKeys also works with qb-vehiclekeys and ND_Core.",
+        "Egy.IsVehicleOwner works on vRP 2. Pass the vehicle as the third argument there. Restart the server after updating.",
+        "Items and weapons work on vRP 2, with its own inventory."
       ]
     },
     "egy_npc": {
-      "version": "3.0.0",
+      "version": "3.1.0",
       "notes": [
-        "Rebuilt on egy_lib (replaces EgyptStudioUi): dialogue box with choices, server-checked actions (heal, duty, shop, events), custom actions via export, Arabic + E",
-        "MIGRATION.md: upgrade guide from the v2 script."
+        "Works on ox_core, ND_Core and vRP 2.",
+        "New: pages. An answer can lead to another line with its own answers (action = 'page').",
+        "New: downed players can press E at a doctor. Before, the conversation closed on them, so nobody could be revived."
       ]
     },
     "egy_os": {
       "version": "3.0.0",
       "notes": [
-        "New OS for PC + laptop on egy_lib (replaces konar_pc, konar_laptop, esx_sit): window manager, taskbar, notes, calculator, whitelisted browser, settings, App SDK",
-        "MIGRATION.md: upgrade guide from the v2 script."
+        "One script for the PC and the laptop, on ESX, QBCore and Qbox. English and Arabic.",
+        "Windows, taskbar, start menu, notes, calculator, browser and settings.",
+        "The browser only opens sites from your config."
       ]
     },
     "egy_phone": {
       "version": "3.1.0",
       "notes": [
-        "Moved into egy-scripts as egy_phone: framework, inventory, money, society and notify now go through egy_lib (ESX / QBCore / Qbox, ox / qs / qb / core inventorie",
-        "Company withdraw (Business app) pays only after the company account removal succeeds.",
-        "UI: Egypt Studio UI Kit font + tokens; the server's egy:accent is the default accent until the player picks a theme."
+        "Renamed from fivem-phone to egy_phone. Your data and the old exports still work.",
+        "Runs on egy_lib, so it finds your framework, inventory and banking script by itself.",
+        "Calls work with pma-voice or saltychat."
       ]
     },
     "egy_pilotjob": {
-      "version": "3.0.0",
+      "version": "3.1.0",
       "notes": [
-        "Rebuilt on egy_lib (replaces konar_flightjob + konar_enterservice): mission board, ranks + XP, server-spawned aircraft, server-checked stops, flight HUD, Arabic",
-        "MIGRATION.md: upgrade guide from the v2 script."
+        "Works on ox_core, ND_Core and vRP 2 as well as ESX, QBCore and Qbox (needs egy_lib 0.3.0).",
+        "The pilot job is added to your framework on the first start (Config.RegisterJob). An existing job is never changed.",
+        "Fixed: two requests at the same moment could start two aircraft or pay the same flight twice while the database was slow."
       ]
     },
     "egy_platescan": {
-      "version": "3.0.0",
+      "version": "3.0.1",
       "notes": [
-        "First release on egy_lib (rebuilt from the old version: server-side checks, new UI kit, Arabic + English).",
-        "Upgrade from v2: flags in the old plates table are imported once (Config.ImportOldFlagsAs). MIGRATION.md."
+        "The front camera lock is now on F11. F8 also opened the FiveM console.",
+        "Players who already joined keep F8 until they change it in Settings > Key Bindings > FiveM."
       ]
     },
     "egy_radio": {
-      "version": "3.0.0",
+      "version": "3.0.1",
       "notes": [
-        "First release on egy_lib (rebuilt from the old version: server-side checks, new UI kit, Arabic + English).",
-        "v2 compatibility: exports['konar_radio']:Give/RemoveRadioChannelAccess (server) keep working; provide 'konar_radio'. MIGRATION.md."
+        "Fixed: the script didn't start on servers that use saltychat without pma-voice.",
+        "Private channels stay locked when pma-voice starts later or restarts.",
+        "The console tells you if there is no voice script."
       ]
     }
   }
