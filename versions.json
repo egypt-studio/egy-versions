@@ -26,11 +26,11 @@
       ]
     },
     "egy_cloakroom": {
-      "version": "3.0.0",
+      "version": "3.1.0",
       "notes": [
-        "Now a separate script on egy_lib, for any job on ESX, QBCore and Qbox. English and Arabic.",
-        "Outfits and equipment by grade, checked on the server.",
-        "Weapons are tracked in the database until they are returned."
+        "Works on ox_core, ND_Core and vRP 2. Needs egy_lib 0.3.3.",
+        "Own clothes works with every clothing script. Before, it did nothing with qb-clothing.",
+        "Changing outfit no longer leaves parts of the last one on, like the SWAT mask."
       ]
     },
     "egy_emotes": {
@@ -42,11 +42,9 @@
       ]
     },
     "egy_lib": {
-      "version": "0.3.2",
+      "version": "0.3.3",
       "notes": [
-        "Egy.HasKeys also works with qb-vehiclekeys and ND_Core.",
-        "Egy.IsVehicleOwner works on vRP 2. Pass the vehicle as the third argument there. Restart the server after updating.",
-        "Items and weapons work on vRP 2, with its own inventory."
+        "Egy.RemoveWeapon also takes a weapon the player has equipped on vRP 2. Restart the server after updating."
       ]
     },
     "egy_npc": {
