@@ -88,11 +88,11 @@
       ]
     },
     "egy_radio": {
-      "version": "3.0.1",
+      "version": "3.1.0",
       "notes": [
-        "Fixed: the script didn't start on servers that use saltychat without pma-voice.",
-        "Private channels stay locked when pma-voice starts later or restarts.",
-        "The console tells you if there is no voice script."
+        "Now also works on ox_core, ND_Core and vRP 2.",
+        "With Config.Item on, using the item opens the radio.",
+        "Turning the channel knob several steps joins only the channel it stops on. It skips private channels you can't use."
       ]
     }
   }
