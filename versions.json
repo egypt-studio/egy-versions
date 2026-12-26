@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "resources": {
     "egy_announce": {
       "version": "3.0.0",
@@ -42,9 +42,11 @@
       ]
     },
     "egy_lib": {
-      "version": "0.3.3",
+      "version": "0.3.4",
       "notes": [
-        "Egy.RemoveWeapon also takes a weapon the player has equipped on vRP 2. Restart the server after updating."
+        "Egy.RegisterUsable works on ox_core, ND_Core and vRP 2. On vRP the item is created for you if it isn't in cfg/items.lua. Restart the server after updating.",
+        "Without a target script, two zones close to each other no longer hide each other's prompt, and E only uses the closest one.",
+        "Zones that aren't square have the right shape in qb-target."
       ]
     },
     "egy_npc": {
@@ -56,11 +58,11 @@
       ]
     },
     "egy_os": {
-      "version": "3.0.0",
+      "version": "3.1.0",
       "notes": [
-        "One script for the PC and the laptop, on ESX, QBCore and Qbox. English and Arabic.",
-        "Windows, taskbar, start menu, notes, calculator, browser and settings.",
-        "The browser only opens sites from your config."
+        "Now also works on ox_core, ND_Core and vRP 2.",
+        "Windows can be resized.",
+        "Notes and settings are saved for each character. Notes from 3.0.0 go to the first character that opens a computer."
       ]
     },
     "egy_phone": {
