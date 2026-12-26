@@ -42,11 +42,9 @@
       ]
     },
     "egy_lib": {
-      "version": "0.3.4",
+      "version": "0.3.5",
       "notes": [
-        "Egy.RegisterUsable works on ox_core, ND_Core and vRP 2. On vRP the item is created for you if it isn't in cfg/items.lua. Restart the server after updating.",
-        "Without a target script, two zones close to each other no longer hide each other's prompt, and E only uses the closest one.",
-        "Zones that aren't square have the right shape in qb-target."
+        "Egy.GetVehicleOwner works on vRP 2, for cars with the normal P 000AAA plate."
       ]
     },
     "egy_npc": {
@@ -82,10 +80,11 @@
       ]
     },
     "egy_platescan": {
-      "version": "3.0.1",
+      "version": "3.1.0",
       "notes": [
-        "The front camera lock is now on F11. F8 also opened the FiveM console.",
-        "Players who already joined keep F8 until they change it in Settings > Key Bindings > FiveM."
+        "Now also works on ox_core, ND_Core and vRP 2.",
+        "New default keys, because the old ones were used by other scripts: NUMPAD7 turns the reader on, NUMPAD8 and NUMPAD5 lock the cameras, F4 opens the tablet.",
+        "Players who already joined keep their old keys until they change them."
       ]
     },
     "egy_radio": {
