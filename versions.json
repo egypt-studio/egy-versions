@@ -2,11 +2,11 @@
   "updated": "2026-12-26",
   "resources": {
     "egy_announce": {
-      "version": "3.0.0",
+      "version": "3.1.0",
       "notes": [
-        "Rebuilt on egy_lib for ESX, QBCore and Qbox. English and Arabic.",
-        "Permissions and payment are checked on the server.",
-        "New TV news banner, with its own design for each department."
+        "Now also works on ox_core, ND_Core and vRP 2.",
+        "The default key is F10. I also opens the HUD settings on QBCore and Qbox. Players who already had I keep it until they change it in their key settings.",
+        "Message length is counted in letters. Arabic messages longer than about 125 letters used to be refused."
       ]
     },
     "egy_barber": {
